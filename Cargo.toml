@@ -1,0 +1,15 @@
+[package]
+name = "rtsh"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0"
+description = "Fuzzy-matching SSH connections via Teleport's tsh"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+clap_complete = "4"
+inquire = "0.7"
+directories = "5"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+serde_json = "1"
